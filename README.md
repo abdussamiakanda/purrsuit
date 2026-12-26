@@ -9,7 +9,7 @@ account and no internet connection.
 
 ## Install
 
-Download the latest version from the [Releases page](https://github.com/abdussamiakanda/purrsuit/releases/latest).
+**[Download for Mac](https://github.com/abdussamiakanda/purrsuit/raw/main/dist/Purrsuit-mac.zip)** · **[Download for Windows](https://github.com/abdussamiakanda/purrsuit/raw/main/dist/Purrsuit.exe)**
 
 Purrsuit is free and not signed with a paid developer certificate, so your computer will warn
 you the first time you open it. The steps below get you past that, once.
@@ -18,7 +18,7 @@ you the first time you open it. The steps below get you past that, once.
 
 Needs macOS 14 or later, on Apple silicon or Intel.
 
-1. Download **Purrsuit-mac.zip** and double-click it to unpack it.
+1. Download [Purrsuit-mac.zip](https://github.com/abdussamiakanda/purrsuit/raw/main/dist/Purrsuit-mac.zip) and double-click it to unpack it.
 2. Drag **Purrsuit** into your **Applications** folder.
 3. Open it. macOS says it could not verify the app. Click **Done**, not Move to Trash.
 4. Open **System Settings → Privacy & Security**, scroll down to the message about Purrsuit,
@@ -41,7 +41,7 @@ open /Applications/Purrsuit.app
 
 Needs 64-bit Windows 10 or 11. There is nothing to install: Purrsuit is a single file.
 
-1. Download **Purrsuit.exe** and put it somewhere it can stay, such as your Documents folder.
+1. Download [Purrsuit.exe](https://github.com/abdussamiakanda/purrsuit/raw/main/dist/Purrsuit.exe) and put it somewhere it can stay, such as your Documents folder.
 2. Double-click it. If Windows shows "Windows protected your PC", click **More info**, then
    **Run anyway**.
 
