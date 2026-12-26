@@ -1,0 +1,44 @@
+#include "Resources.h"
+
+APP_ICON ICON "Purrsuit.ico"
+1 24 "Purrsuit.manifest"
+
+CAT_VERTEX RCDATA "shaders/CatVertex.cso"
+CAT_PIXEL RCDATA "shaders/CatPixel.cso"
+STRETCH_VERTEX RCDATA "shaders/StretchVertex.cso"
+STRETCH_PIXEL RCDATA "shaders/StretchPixel.cso"
+
+101 RCDATA "../Sounds/meow1.wav"
+102 RCDATA "../Sounds/meow2.wav"
+103 RCDATA "../Sounds/meow3.wav"
+104 RCDATA "../Sounds/meow4.wav"
+111 RCDATA "../Sounds/mew1.wav"
+112 RCDATA "../Sounds/mew2.wav"
+113 RCDATA "../Sounds/mew3.wav"
+121 RCDATA "../Sounds/trill1.wav"
+122 RCDATA "../Sounds/trill2.wav"
+123 RCDATA "../Sounds/trill3.wav"
+131 RCDATA "../Sounds/yawn1.wav"
+141 RCDATA "../Sounds/land1.wav"
+PURR RCDATA "../Sounds/purr.wav"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "FileDescription", "Purrsuit"
+      VALUE "FileVersion", "1.0"
+      VALUE "ProductName", "Purrsuit"
+      VALUE "ProductVersion", "1.0"
+      VALUE "OriginalFilename", "Purrsuit.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
